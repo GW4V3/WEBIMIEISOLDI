@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IMIEISOLDI v1.1.0 – Gestisci i tuoi soldi in 2 secondi</title>
+  <title>IMIEISOLDI v1.2.0 – Gestisci i tuoi soldi in 2 secondi</title>
   <link rel="icon" href="image_d857c56b.jpg" />
   <link rel="apple-touch-icon" href="image_d857c56b.jpg" />
   <link rel="preconnect" href="https://googleapis.com" />
   <link rel="preconnect" href="https://gstatic.com" crossorigin />
-  <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://googleapis.com" rel="stylesheet" />
   <style>
     :root {
       --bg: #F8FAFC;
@@ -67,7 +67,7 @@
       background: linear-gradient(135deg, var(--primary), var(--secondary));
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .hero p { font-size: 0.92rem; color: var(--muted); max-width: 500px; margin: 0 auto 16px; }
+    .hero p { font-size: 0.92rem; color: var(--muted); max-width: 520px; margin: 0 auto 16px; }
     .scroll-arrow {
       display: inline-flex; flex-direction: column; align-items: center; gap: 5px;
       text-decoration: none; color: var(--primary); font-size: 0.76rem; font-weight: 700; margin-bottom: 24px;
@@ -115,10 +115,11 @@
       box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
     }
     .m-nav-active { background: rgba(0, 169, 127, 0.14); padding: 3px 8px; border-radius: 8px; }
-    .keypad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-top: 8px; }
-    .key { background: #fff; border: 1px solid var(--border); text-align: center; padding: 6px 0; border-radius: 10px; font-size: 0.76rem; font-weight: 700; }
-    .bar-wrap { background: #E2E8F0; height: 6px; border-radius: 99px; overflow: hidden; margin-top: 5px; }
-    .bar-fill { height: 100%; border-radius: 99px; }
+    .m-plus {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff; font-weight: 800; width: 22px; height: 22px; border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center; font-size: 0.85rem;
+    }
     .slide-dots { display: flex; justify-content: center; gap: 6px; margin-top: 10px; }
     .s-dot { width: 6px; height: 6px; border-radius: 50%; background: #CBD5E1; border: none; cursor: pointer; transition: all 0.25s; }
     .s-dot.active { width: 18px; border-radius: 99px; background: var(--primary); }
@@ -188,12 +189,12 @@
 
     <section class="hero">
       <div class="pill">
-        <span class="dot"></span>
+                <span class="dot"></span>
         <span>100% GRATUITA • ZERO PUBBLICITÀ</span>
-        <span class="ver-badge">v1.1.0</span>
+        <span class="ver-badge">v1.2.0</span>
       </div>
       <h1>Smetti di chiederti <em>dove finiscono i tuoi soldi</em>.</h1>
-      <p>Il tuo mese parte dal giorno dello stipendio, segni una spesa in 2 secondi, personalizzi le tue categorie e gestisci anche la lista della spesa.</p>
+      <p>Il tuo mese parte dallo stipendio, segni una spesa in 2 secondi e condividi bilancio, lista della spesa, dispensa e freezer in tempo reale.</p>
       <a href="#download" class="scroll-arrow">
         <span>Scopri le novità e installa</span>
         <div class="arrow-circle">↓</div>
@@ -217,47 +218,44 @@
               <div class="m-row"><span>🛒 Supermercato</span><strong>- € 42,80</strong></div>
               <div class="m-row"><span>🏠 Affitto (Fissa)</span><strong>- € 550,00</strong></div>
               <div class="m-float-nav">
-                <span class="m-nav-active">🏠</span><span>🧾</span><span>📅</span><span>📊</span><span>⚙️</span>
-              </div>
-            </div>
-
-            <div class="slide">
-              <div class="m-hero" style="text-align:center;">
-                <div style="font-size:0.7rem;opacity:0.9;">Inserimento Rapido</div>
-                <div class="m-amt">€ 14,50</div>
-                <span class="m-tag">🍝 Pranzo • 1 tocco</span>
-              </div>
-              <div class="keypad">
-                <div class="key">1</div><div class="key">2</div><div class="key">3</div>
-                <div class="key">4</div><div class="key">5</div><div class="key">6</div>
-                <div class="key">7</div><div class="key">8</div><div class="key">9</div>
-              </div>
-              <div class="m-float-nav">
-                <span>🏠</span><span class="m-nav-active">🧾</span><span>📅</span><span>📊</span><span>⚙️</span>
+                <span class="m-nav-active">🏠</span><span>🧾</span><span class="m-plus">+</span><span>📅</span><span>📊</span>
               </div>
             </div>
 
             <div class="slide">
               <div class="m-hero">
-                <div style="font-size:0.7rem;opacity:0.9;">Novità v1.1.0</div>
-                <div style="font-size:1.15rem;font-weight:800;margin-top:2px;">🎨 Personalizza</div>
-                <span class="m-tag">Crea, modifica ed elimina categorie</span>
+                <div style="font-size:0.7rem;opacity:0.9;">Novità v1.2.0</div>
+                <div style="font-size:1.15rem;font-weight:800;margin-top:2px;">🥫 LAMIADISPENSA</div>
+                <span class="m-tag">Dispensa e Il mio Freezer</span>
               </div>
-              <div class="m-row"><span>🏋️ Palestra (Nuova)</span><strong style="color:var(--primary);">Attiva ✓</strong></div>
-              <div class="m-row"><span>🐾 Animali (Nuova)</span><strong style="color:var(--primary);">Attiva ✓</strong></div>
-              <div class="m-row"><span>🩺 Visite mediche</span><strong style="color:var(--secondary);">In barra</strong></div>
+              <div class="m-row"><span>🍝 Pasta &amp; Riso</span><strong>3 conf.</strong></div>
+              <div class="m-row"><span>❄️ Petto di pollo (Freezer)</span><strong>0 · Finito</strong></div>
+              <div class="m-row" style="background:rgba(0,169,127,0.1);border-color:var(--primary);">
+                <strong style="color:var(--primary);">🛒 Sposta in LAMIASPESA</strong><strong>1 tocco</strong>
+              </div>
             </div>
 
             <div class="slide">
               <div class="m-hero">
-                <div style="font-size:0.7rem;opacity:0.9;">Novità v1.1.0</div>
+                <div style="font-size:0.7rem;opacity:0.9;">Novità v1.2.0</div>
+                <div style="font-size:1.15rem;font-weight:800;margin-top:2px;">🎨 Personalizza 2.0</div>
+                <span class="m-tag">Variabili e Fisse separate</span>
+              </div>
+              <div class="m-row"><span>🏠 Affitto/Condominio</span><strong style="color:var(--secondary);">Fissa ✓</strong></div>
+              <div class="m-row"><span>🏋️ Palestra (Nuova)</span><strong style="color:var(--primary);">Variabile ✓</strong></div>
+              <div class="m-row"><span>👥 Gruppo Famiglia</span><strong style="color:var(--primary);">Live ✓</strong></div>
+            </div>
+
+            <div class="slide">
+              <div class="m-hero">
+                <div style="font-size:0.7rem;opacity:0.9;">Collegata alla dispensa</div>
                 <div style="font-size:1.15rem;font-weight:800;margin-top:2px;">🛒 LAMIASPESA</div>
-                <span class="m-tag">Lista intelligente collegata</span>
+                <span class="m-tag">Carrello condiviso</span>
               </div>
               <div class="m-row"><span style="text-decoration:line-through;color:var(--muted);">✓ Latte &amp; Pane</span><strong>€ 4,20</strong></div>
               <div class="m-row"><span>⬜ Frutta e verdura</span><strong>€ 8,50</strong></div>
               <div class="m-row" style="background:rgba(0,169,127,0.1);border-color:var(--primary);">
-                <strong style="color:var(--primary);">💳 Registra in Supermercato</strong><strong>1 tocco</strong>
+                <strong style="color:var(--primary);">💳 Registra scontrino</strong><strong>1 tocco</strong>
               </div>
             </div>
           </div>
@@ -273,39 +271,38 @@
 
     <section class="grid">
       <div class="box">
-        <div class="box-icon">⚡</div>
-        <h3>Inserimento in 2 secondi</h3>
-        <p>Apri l'app e digita subito l'importo dal widget rapido coordinato o dalle pillole veloci nella Home.</p>
+        <div class="box-icon">🥫</div>
+        <h3>LAMIADISPENSA &amp; Freezer</h3>
+        <p>Gestisci scorte di casa e surgelati per categoria e sposta i prodotti finiti direttamente in LAMIASPESA.</p>
+      </div>
+      <div class="box">
+        <div class="box-icon">👥</div>
+        <h3>Condivisione in tempo reale</h3>
+        <p>Sincronizza bilancio, spese fisse, lista della spesa e dispensa in coppia o in famiglia istantaneamente.</p>
       </div>
       <div class="box">
         <div class="box-icon">🎨</div>
-        <h3>Personalizza categorie</h3>
-        <p>Crea categorie su misura con nome, emoji e colore, modifica o elimina quelle create e scegli la barra rapida.</p>
+        <h3>Personalizza Categorie 2.0</h3>
+        <p>Modifica anche le categorie predefinite e scegli separatamente quali mostrare tra variabili e fisse.</p>
       </div>
       <div class="box">
         <div class="box-icon">🛒</div>
         <h3>LAMIASPESA intelligente</h3>
-        <p>Spunta i prodotti al supermercato, controlla la stima del carrello e registra lo scontrino nel bilancio con un tocco.</p>
+        <p>Spunta i prodotti al supermercato, controlla il totale stimato e registra la spesa nel bilancio in un tocco.</p>
       </div>
       <div class="box">
-        <div class="box-icon">📅</div>
-        <h3>Il mese parte dallo stipendio</h3>
-        <p>Il ciclo del budget si adatta alla data reale in cui ricevi lo stipendio e calcola il saldo previsto.</p>
-      </div>
-      <div class="box">
-        <div class="box-icon">🔄</div>
-        <h3>Spese fisse automatiche</h3>
-        <p>Imposta affitto, bollette e rate una sola volta: si ripetono ogni mese con stato pagato o da pagare.</p>
+        <div class="box-icon">⚡</div>
+        <h3>Tasto + centrale &amp; Widget rapido</h3>
+        <p>Inserisci ogni movimento in 2 secondi dal tasto centrale o dal tastierino rapido all'apertura.</p>
       </div>
       <div class="box">
         <div class="box-icon">📊</div>
-        <h3>Report PDF, Excel e Immagine</h3>
-        <p>Esporta i riepiloghi completi delle tue spese e condividi il bilancio in famiglia o in coppia.</p>
+        <h3>Ciclo stipendio &amp; Report</h3>
+        <p>Budget calibrato sul giorno di paga, spese fisse automatiche ed export completi in PDF, Excel e immagine.</p>
       </div>
     </section>
-
     <section id="download" class="download-section">
-      <h2>Inizia subito a usare IMIEISOLDI v1.1.0</h2>
+      <h2>Inizia subito a usare IMIEISOLDI v1.2.0</h2>
       <p>Nessuno store richiesto: aprila e salvala nella schermata Home come una vera app.</p>
       <div class="cta">
         <button id="installBtn" class="btn-main">🚀 Apri e Installa l'App Gratis</button>
@@ -331,7 +328,7 @@
       </div>
     </section>
 
-    <footer>IMIEISOLDI v1.1.0 • Creata per semplificare le tue spese quotidiane.</footer>
+    <footer>IMIEISOLDI v1.2.0 • Creata per semplificare le tue spese quotidiane.</footer>
   </div>
 
   <script>
@@ -370,3 +367,4 @@
   </script>
 </body>
 </html>
+
